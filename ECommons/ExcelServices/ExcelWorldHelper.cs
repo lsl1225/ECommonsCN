@@ -153,6 +153,7 @@ public static class ExcelWorldHelper
         NA = 2,
         EU = 3,
         OC = 4,
+        CN = 5,
     }
 
     public static Region GetRegion(this World world)
